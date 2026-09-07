@@ -102,3 +102,5 @@ team project	團隊專案
 segment	分節
 source file	來源檔案
 target file	目標檔案
+pattern	式樣
+mapping	對應關係
