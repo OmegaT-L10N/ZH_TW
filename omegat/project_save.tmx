@@ -182,10 +182,26 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&amp;Exact search</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T153924Z" creationid="brlin" creationdate="20260907T153924Z">
+        <seg>完全符合搜尋(&amp;E)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&amp;Exported TMs</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260901T162019Z" creationid="brlin" creationdate="20260901T162019Z">
         <seg>已匯出的翻譯記憶(&amp;E)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&amp;Files</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154531Z" creationid="brlin" creationdate="20260907T154531Z">
+        <seg>檔案(&amp;F)</seg>
       </tuv>
     </tu>
     <tu>
@@ -246,6 +262,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&amp;In translation</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154421Z" creationid="brlin" creationdate="20260907T154421Z">
+        <seg>於譯文(&amp;I)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&amp;Insert</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260819T144258Z" creationid="brlin" creationdate="20260819T144258Z">
@@ -258,6 +282,14 @@
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260901T162430Z" creationid="brlin" creationdate="20260901T162430Z">
         <seg>插入比對結果或選取範圍(&amp;I)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&amp;Keyword search</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T153853Z" creationid="brlin" creationdate="20260907T153853Z">
+        <seg>關鍵字搜尋(&amp;K)</seg>
       </tuv>
     </tu>
     <tu>
@@ -370,6 +402,14 @@
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260901T162355Z" creationid="brlin" creationdate="20260901T162355Z">
         <seg>回復(&amp;R)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&amp;Regular expressions</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T153940Z" creationid="brlin" creationdate="20260907T153940Z">
+        <seg>正則表達式(&amp;R)</seg>
       </tuv>
     </tu>
     <tu>
@@ -514,6 +554,14 @@
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260903T171029Z" creationid="brlin" creationdate="20260903T171029Z">
         <seg>工具(&amp;T)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&amp;Translated</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154314Z" creationid="brlin" creationdate="20260907T154314Z">
+        <seg>已翻譯(&amp;T)</seg>
       </tuv>
     </tu>
     <tu>
@@ -879,6 +927,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Add</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T135622Z" creationid="brlin" creationdate="20260907T135622Z">
+        <seg>新增</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Add &amp;Files...</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260901T154831Z" creationid="brlin" creationdate="20260901T154831Z">
@@ -947,6 +1003,14 @@
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260903T174240Z" creationid="brlin" creationdate="20260903T174240Z">
         <seg>陣列不能是空的</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Aut&amp;hor:</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154053Z" creationid="brlin" creationdate="20260907T154053Z">
+        <seg>作者：(&amp;H)</seg>
       </tuv>
     </tu>
     <tu>
@@ -1071,6 +1135,22 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Changed &amp;before:</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154124Z" creationid="brlin" creationdate="20260907T154124Z">
+        <seg>於…前變更：(&amp;B)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Changed after:</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154130Z" creationid="brlin" creationdate="20260907T154111Z">
+        <seg>於…後變更：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Characters (w/ spaces)</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260903T173755Z" creationid="brlin" creationdate="20260903T173755Z">
@@ -1171,6 +1251,14 @@
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260901T161651Z" creationid="brlin" creationdate="20260901T161651Z">
         <seg>提交目標檔案(&amp;I)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Comment:</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154940Z" creationid="brlin" creationdate="20260907T154940Z">
+        <seg>註釋：</seg>
       </tuv>
     </tu>
     <tu>
@@ -1335,6 +1423,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Current project configuration will be overridden by the remote project configuration.</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T135521Z" creationid="brlin" creationdate="20260907T135521Z">
+        <seg>目前專案設定會被遠端專案設定覆寫。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Cursor locked</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260903T151126Z" creationid="brlin" creationdate="20260903T151126Z">
@@ -1399,10 +1495,26 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Display:</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154453Z" creationid="brlin" creationdate="20260907T154453Z">
+        <seg>顯示：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Do you really want to quit?</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260902T172636Z" creationid="brlin" creationdate="20260902T172636Z">
         <seg>您真的要退出嗎？</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Do you want to continue?</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154612Z" creationid="brlin" creationdate="20260907T154612Z">
+        <seg>您要繼續嗎？</seg>
       </tuv>
     </tu>
     <tu>
@@ -1479,6 +1591,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>ERROR: {0}</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T153711Z" creationid="brlin" creationdate="20260907T153711Z">
+        <seg>錯誤：{0}</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Each translated user manual comes in a different language folder.</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260831T133824Z" creationid="brlin" creationdate="20260831T133824Z">
@@ -1491,6 +1611,14 @@
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260830T153519Z" creationid="brlin" creationdate="20260830T153519Z">
         <seg>電子郵件地址：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Empty repository URL in the mapping</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T135939Z" creationid="brlin" creationdate="20260907T135939Z">
+        <seg>對應關係中存在空的儲存庫 URL</seg>
       </tuv>
     </tu>
     <tu>
@@ -1523,6 +1651,16 @@
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260818T144141Z" creationid="brlin" creationdate="20260818T144141Z">
         <seg>英文版翻譯者們</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Enter a language code in xx-YY, xxx-YY, xx_YY or xxx_YY format, where xx or xxx 
+is the language code and YY is the region or country code (optional).</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T140314Z" creationid="brlin" creationdate="20260907T140243Z">
+        <seg>以 xx-YY、xxx-YY、xx_YY 或 xxx_YY 格式輸入語言代碼
+xx、xxx 代表語言代碼，YY 則代表區域或國家代碼（選填）。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1595,6 +1733,14 @@
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260903T174205Z" creationid="brlin" creationdate="20260903T174205Z">
         <seg>精確配對：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Exclude pattern</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T135741Z" creationid="brlin" creationdate="20260907T135741Z">
+        <seg>排除式樣</seg>
       </tuv>
     </tu>
     <tu>
@@ -1735,6 +1881,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>File</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T140005Z" creationid="brlin" creationdate="20260907T135955Z">
+        <seg>檔案</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>File Name</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260903T173852Z" creationid="brlin" creationdate="20260903T173852Z">
@@ -1815,6 +1969,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Folder exists and is not empty.</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T153804Z" creationid="brlin" creationdate="20260907T153804Z">
+        <seg>資料夾存在且不是空的。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Folder {0} was automatically created for team mode project</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260903T173128Z" creationid="brlin" creationdate="20260903T173128Z">
@@ -1847,6 +2009,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Full/half-&amp;width char insensitive</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154157Z" creationid="brlin" creationdate="20260907T154148Z">
+        <seg>不區分全/半形字元(&amp;W)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Fuzzy matching</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260818T150551Z" creationid="brlin" creationdate="20260818T150429Z">
@@ -1859,6 +2029,14 @@
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260818T145849Z" creationid="brlin" creationdate="20260818T145849Z">
         <seg>OmegaT 入門</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Git</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T135945Z" creationid="brlin" creationdate="20260907T135945Z">
+        <seg>Git</seg>
       </tuv>
     </tu>
     <tu>
@@ -1895,6 +2073,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Glossary file: {0}</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154947Z" creationid="brlin" creationdate="20260907T154947Z">
+        <seg>詞彙檔：{0}</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Go to Segment</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260903T150216Z" creationid="brlin" creationdate="20260903T150216Z">
@@ -1915,6 +2101,22 @@
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260830T153116Z" creationid="brlin" creationdate="20260830T153116Z">
         <seg>Google 翻譯 v2</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>HTTP(S)</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T135957Z" creationid="brlin" creationdate="20260907T135957Z">
+        <seg>HTTP(S)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Hide &amp;Options</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154044Z" creationid="brlin" creationdate="20260907T154044Z">
+        <seg>隱藏選項(&amp;O)</seg>
       </tuv>
     </tu>
     <tu>
@@ -2033,6 +2235,38 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>In comments</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154028Z" creationid="brlin" creationdate="20260907T154028Z">
+        <seg>在註釋中</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>In notes</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154023Z" creationid="brlin" creationdate="20260907T154023Z">
+        <seg>在注記中</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>In so&amp;urce</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154408Z" creationid="brlin" creationdate="20260907T154408Z">
+        <seg>於原文(&amp;U)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Include pattern</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T135810Z" creationid="brlin" creationdate="20260907T135810Z">
+        <seg>包含式樣</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Individual File Statistics:</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260903T173847Z" creationid="brlin" creationdate="20260903T173847Z">
@@ -2125,6 +2359,22 @@
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260818T151300Z" creationid="brlin" creationdate="20260818T151300Z">
         <seg>與機器翻譯、神經網路機器翻譯軟體、Web 服務交互</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Invalid repository type: {0}</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T135820Z" creationid="brlin" creationdate="20260907T135820Z">
+        <seg>無效的儲存庫類型：{0}</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Invalid translated file language!</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T151552Z" creationid="brlin" creationdate="20260907T151357Z">
+        <seg>無效的已翻譯檔案語言！</seg>
       </tuv>
     </tu>
     <tu>
@@ -2333,6 +2583,14 @@ https://omegat.sourceforge.io/manual-standard/en/chapter.panes.html#panes.editor
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Local file/folder</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T135731Z" creationid="brlin" creationdate="20260907T135731Z">
+        <seg>本地檔案/資料夾</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Local post-processing commands</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260903T174601Z" creationid="brlin" creationdate="20260903T174601Z">
@@ -2365,6 +2623,22 @@ https://omegat.sourceforge.io/manual-standard/en/chapter.panes.html#panes.editor
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Location</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154512Z" creationid="brlin" creationdate="20260907T154512Z">
+        <seg>位置</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Main Memor&amp;y</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154300Z" creationid="brlin" creationdate="20260907T154300Z">
+        <seg>主要記憶(&amp;Y)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Make sure all links are outside the source folder and subfolders.</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260903T145849Z" creationid="brlin" creationdate="20260903T145822Z">
@@ -2385,6 +2659,14 @@ https://omegat.sourceforge.io/manual-standard/en/chapter.panes.html#panes.editor
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260819T150353Z" creationid="brlin" creationdate="20260819T150353Z">
         <seg>使用手冊</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Mapping of local folders to remote folders in repositories</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T135720Z" creationid="brlin" creationdate="20260907T135720Z">
+        <seg>本地資料夾與儲存庫遠端資料夾的對應關係</seg>
       </tuv>
     </tu>
     <tu>
@@ -2566,6 +2848,22 @@ https://omegat.sourceforge.io/manual-standard/en/chapter.panes.html#panes.editor
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Now</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154057Z" creationid="brlin" creationdate="20260907T154057Z">
+        <seg>現在</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Number of matching segments:</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154623Z" creationid="brlin" creationdate="20260907T154623Z">
+        <seg>吻合的分節數：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Number of unique segments</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260903T150406Z" creationid="brlin" creationdate="20260901T161449Z">
@@ -2622,6 +2920,14 @@ https://omegat.sourceforge.io/manual-standard/en/chapter.panes.html#panes.editor
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>OmegaT Project Folder</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T153753Z" creationid="brlin" creationdate="20260907T153753Z">
+        <seg>OmegaT 專案資料夾</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>OmegaT Screenshot</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260818T151313Z" creationid="brlin" creationdate="20260818T151313Z">
@@ -2634,6 +2940,14 @@ https://omegat.sourceforge.io/manual-standard/en/chapter.panes.html#panes.editor
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260818T150159Z" creationid="brlin" creationdate="20260818T150130Z">
         <seg>OmegaT 可以跟某些機器翻譯軟體或網路服務進行交互）</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>OmegaT does not have read and write permissions for this folder.</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T153826Z" creationid="brlin" creationdate="20260907T153826Z">
+        <seg>OmegaT 沒有此資料夾的讀取與寫入權限。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2960,6 +3274,14 @@ everything.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Pro&amp;ject</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154535Z" creationid="brlin" creationdate="20260907T154535Z">
+        <seg>專案(&amp;J)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Professional features</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260818T150408Z" creationid="brlin" creationdate="20260818T150310Z">
@@ -3056,6 +3378,22 @@ everything.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Recursi&amp;ve search</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154549Z" creationid="brlin" creationdate="20260907T154549Z">
+        <seg>遞迴搜尋(&amp;V)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Reference T&amp;Ms</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154309Z" creationid="brlin" creationdate="20260907T154309Z">
+        <seg>參考翻譯記憶(&amp;M)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Reload the project now?</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260903T143607Z" creationid="brlin" creationdate="20260903T143607Z">
@@ -3120,6 +3458,30 @@ everything.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Remote file/folder</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T135736Z" creationid="brlin" creationdate="20260907T135736Z">
+        <seg>遠端檔案/資料夾</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Remote repositories</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T135637Z" creationid="brlin" creationdate="20260907T135637Z">
+        <seg>遠端儲存庫</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Remove</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T135628Z" creationid="brlin" creationdate="20260907T135628Z">
+        <seg>移除</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Remove ta&amp;gs</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260903T174553Z" creationid="brlin" creationdate="20260903T174553Z">
@@ -3152,10 +3514,42 @@ everything.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Replace with:</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T153845Z" creationid="brlin" creationdate="20260907T153845Z">
+        <seg>取代為：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Replace...</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260901T162710Z" creationid="brlin" creationdate="20260901T162710Z">
         <seg>取代…</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Repository</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T135723Z" creationid="brlin" creationdate="20260907T135723Z">
+        <seg>儲存庫</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Repository {0} is already present</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T135829Z" creationid="brlin" creationdate="20260907T135829Z">
+        <seg>{0} 儲存庫已經存在</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Repository {0} unknown</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T135845Z" creationid="brlin" creationdate="20260907T135845Z">
+        <seg>未知的 {0} 版控庫</seg>
       </tuv>
     </tu>
     <tu>
@@ -3196,6 +3590,14 @@ everything.</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260819T144808Z" creationid="brlin" creationdate="20260819T144808Z">
         <seg>正在於 Java {0}（{1} 位元）執行</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>S&amp;pace matches nbsp</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154245Z" creationid="brlin" creationdate="20260907T154245Z">
+        <seg>空白字元亦比對不斷行空格(nbsp)(&amp;P)</seg>
       </tuv>
     </tu>
     <tu>
@@ -3252,6 +3654,22 @@ everything.</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260901T162724Z" creationid="brlin" creationdate="20260901T162724Z">
         <seg>搜尋辭典</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Search for:</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T153838Z" creationid="brlin" creationdate="20260907T153838Z">
+        <seg>搜尋：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Search in</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154254Z" creationid="brlin" creationdate="20260907T154254Z">
+        <seg>搜尋於</seg>
       </tuv>
     </tu>
     <tu>
@@ -3360,6 +3778,14 @@ everything.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Select Fol&amp;der</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154518Z" creationid="brlin" creationdate="20260907T154518Z">
+        <seg>選擇資料夾(&amp;D)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Select Mat&amp;ch</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260902T144140Z" creationid="brlin" creationdate="20260902T144140Z">
@@ -3404,6 +3830,14 @@ everything.</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260902T144244Z" creationid="brlin" creationdate="20260902T144244Z">
         <seg>選取配對 #&amp;5</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Select a different folder.</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T153809Z" creationid="brlin" creationdate="20260907T153809Z">
+        <seg>請選擇另一個資料夾。</seg>
       </tuv>
     </tu>
     <tu>
@@ -3569,6 +4003,14 @@ everything.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Source term:</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154928Z" creationid="brlin" creationdate="20260907T154928Z">
+        <seg>來源詞彙：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Source/translation length (characters)</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260902T172712Z" creationid="brlin" creationdate="20260902T172712Z">
@@ -3597,6 +4039,14 @@ everything.</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260903T174124Z" creationid="brlin" creationdate="20260903T174124Z">
         <seg>統計數據</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Subversion</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T135950Z" creationid="brlin" creationdate="20260907T135950Z">
+        <seg>Subversion</seg>
       </tuv>
     </tu>
     <tu>
@@ -3633,6 +4083,14 @@ everything.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>TM Search &amp;Options</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154038Z" creationid="brlin" creationdate="20260907T154038Z">
+        <seg>翻譯記憶搜尋選項(&amp;O)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>TMX Level 1</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260903T174427Z" creationid="brlin" creationdate="20260903T174427Z">
@@ -3661,6 +4119,38 @@ everything.</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260903T174538Z" creationid="brlin" creationdate="20260903T174538Z">
         <seg>目標語言分詞元器(tokenizer)：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Target term:</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154933Z" creationid="brlin" creationdate="20260907T154933Z">
+        <seg>目標詞彙：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Team Mode Repository Mapping</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T135615Z" creationid="brlin" creationdate="20260907T135615Z">
+        <seg>團隊模式專案映射關係</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Text Replace</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154556Z" creationid="brlin" creationdate="20260907T154556Z">
+        <seg>文字取代</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Text Search</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154554Z" creationid="brlin" creationdate="20260907T154554Z">
+        <seg>文字搜尋</seg>
       </tuv>
     </tu>
     <tu>
@@ -3721,6 +4211,14 @@ everything.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>The dictionary files folder does not exist!</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T153703Z" creationid="brlin" creationdate="20260907T153703Z">
+        <seg>辭典檔資料夾不存在！</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>The documentation distribution license.</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260830T161743Z" creationid="brlin" creationdate="20260830T161743Z">
@@ -3733,6 +4231,14 @@ everything.</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260831T133653Z" creationid="brlin" creationdate="20260831T133653Z">
         <seg>說明文件的資料夾</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>The export translation memory folder does not exist!</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T153653Z" creationid="brlin" creationdate="20260907T153653Z">
+        <seg>匯出翻譯記憶資料夾不存在！</seg>
       </tuv>
     </tu>
     <tu>
@@ -3801,6 +4307,14 @@ everything.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>The glossary files folder does not exist!</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T153553Z" creationid="brlin" creationdate="20260907T153553Z">
+        <seg>詞彙表檔案資料夾不存在！</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>The index to the multilingual user manual.</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260831T133557Z" creationid="brlin" creationdate="20260831T133557Z">
@@ -3841,6 +4355,14 @@ everything.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>The original file is backed up as: {0}</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T135552Z" creationid="brlin" creationdate="20260907T135552Z">
+        <seg>原始檔被備份為：{0}</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>The philosophy of the project is described &lt;a0&gt;here&lt;/a0&gt;.</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260818T144317Z" creationid="brlin" creationdate="20260818T144317Z">
@@ -3877,6 +4399,54 @@ everything.</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260830T153919Z" creationid="brlin" creationdate="20260830T153919Z">
         <seg>推薦或預設的路徑如下：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>The source file language entered is invalid!</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T140034Z" creationid="brlin" creationdate="20260907T140034Z">
+        <seg>輸入的原始檔名無效！</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>The source files folder does not exist!</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T153530Z" creationid="brlin" creationdate="20260907T153530Z">
+        <seg>來源檔案資料夾不存在！</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>The translated files folder does not exist!</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T153538Z" creationid="brlin" creationdate="20260907T153538Z">
+        <seg>已翻譯檔案資料夾不存在！</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>The translation memory files folder does not exist!</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T153640Z" creationid="brlin" creationdate="20260907T153640Z">
+        <seg>翻譯記憶檔案資料夾不存在！</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>The writable glossary file folder does not exist!</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T153614Z" creationid="brlin" creationdate="20260907T153614Z">
+        <seg>可寫入詞彙表檔案資料夾不存在！</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>The writable glossary file must be inside the glossary folder</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T153630Z" creationid="brlin" creationdate="20260907T153630Z">
+        <seg>可寫入詞彙表檔案必須位於詞彙表資料夾中</seg>
       </tuv>
     </tu>
     <tu>
@@ -3969,6 +4539,14 @@ everything.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Trans&amp;lated or untranslated</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154436Z" creationid="brlin" creationdate="20260907T154436Z">
+        <seg>已翻譯或未翻譯(&amp;L)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Translated Files Folder</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260903T174908Z" creationid="brlin" creationdate="20260903T174908Z">
@@ -4049,6 +4627,14 @@ everything.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Trying with backup file</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T135501Z" creationid="brlin" creationdate="20260907T135501Z">
+        <seg>正在嘗試使用備份檔</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Tutorials</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260819T150356Z" creationid="brlin" creationdate="20260819T150356Z">
@@ -4057,10 +4643,26 @@ everything.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Type</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T135648Z" creationid="brlin" creationdate="20260907T135648Z">
+        <seg>類型</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Type the translation of the first segment.</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260903T150406Z" creationid="brlin" creationdate="20260819T141447Z">
         <seg>輸入第一個分節的翻譯。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>U&amp;ntranslated</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154319Z" creationid="brlin" creationdate="20260907T154319Z">
+        <seg>未翻譯(&amp;N)</seg>
       </tuv>
     </tu>
     <tu>
@@ -4101,6 +4703,14 @@ https://omegat.sourceforge.io/manual-standard/en/chapter.panes.html#panes.editor
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Unable to convert project!</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T135558Z" creationid="brlin" creationdate="20260907T135558Z">
+        <seg>無法轉換專案！</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Unable to create a backup file of {0}</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260903T175043Z" creationid="brlin" creationdate="20260903T175043Z">
@@ -4113,6 +4723,14 @@ https://omegat.sourceforge.io/manual-standard/en/chapter.panes.html#panes.editor
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260903T145933Z" creationid="brlin" creationdate="20260903T145928Z">
         <seg>因闕漏或毀損的文件標籤而無法建立被翻譯的檔案。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Unable to download team project!</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T135604Z" creationid="brlin" creationdate="20260907T135604Z">
+        <seg>無法下載團隊專案！</seg>
       </tuv>
     </tu>
     <tu>
@@ -4464,6 +5082,14 @@ The current setting is {0}MB;</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Wrong URL detected in Linkifier: {0}</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T153745Z" creationid="brlin" creationdate="20260907T153745Z">
+        <seg>Linkifier 中偵測到錯誤的 URL：{0}</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>XHTML and HTML</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260818T150827Z" creationid="brlin" creationdate="20260818T150827Z">
@@ -4484,6 +5110,14 @@ The current setting is {0}MB;</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260818T150308Z" creationid="brlin" creationdate="20260818T150215Z">
         <seg>另外您可以任意地將其複製並分發給其他人，甚至是修改 OmegaT 以符合您自身的需求。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>You are going to modify {0} segments.</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154607Z" creationid="brlin" creationdate="20260907T154607Z">
+        <seg>您將要修改 {0} 個分節。</seg>
       </tuv>
     </tu>
     <tu>
@@ -4526,6 +5160,14 @@ The current setting is {0}MB;</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260903T175026Z" creationid="brlin" creationdate="20260903T175026Z">
         <seg>ZIP 檔案</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>all matching segments</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154501Z" creationid="brlin" creationdate="20260907T154501Z">
+        <seg>所有吻合的分節</seg>
       </tuv>
     </tu>
     <tu>
@@ -4574,6 +5216,14 @@ The current setting is {0}MB;</seg>
       </tuv>
       <tuv lang="zh-TW" changeid="brlin" changedate="20260831T133734Z" creationid="brlin" creationdate="20260831T133734Z">
         <seg>en/</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>file names</seg>
+      </tuv>
+      <tuv lang="zh-TW" changeid="brlin" changedate="20260907T154508Z" creationid="brlin" creationdate="20260907T154508Z">
+        <seg>檔案名稱</seg>
       </tuv>
     </tu>
     <tu>
